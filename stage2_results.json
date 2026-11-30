@@ -1,0 +1,283 @@
+{
+  "seed": 42,
+  "candidate_order_q0_to_q9": [
+    "C0168",
+    "C0202",
+    "C0091",
+    "C0322",
+    "C0170",
+    "C0005",
+    "C0364",
+    "C0093",
+    "C0193",
+    "C0345"
+  ],
+  "top_10": [
+    {
+      "customer_id": "C0168",
+      "predicted_probability": 0.207877786553,
+      "contact_cost": 1,
+      "expected_deposit_value": 16,
+      "capacity_units": 2,
+      "customer_segment": "B",
+      "expected_net_value": 2.326044584848
+    },
+    {
+      "customer_id": "C0202",
+      "predicted_probability": 0.206179199532,
+      "contact_cost": 4,
+      "expected_deposit_value": 26,
+      "capacity_units": 3,
+      "customer_segment": "A",
+      "expected_net_value": 1.3606591878319998
+    },
+    {
+      "customer_id": "C0091",
+      "predicted_probability": 0.195725474965,
+      "contact_cost": 2,
+      "expected_deposit_value": 29,
+      "capacity_units": 1,
+      "customer_segment": "A",
+      "expected_net_value": 3.676038773985
+    },
+    {
+      "customer_id": "C0322",
+      "predicted_probability": 0.194365291534,
+      "contact_cost": 1,
+      "expected_deposit_value": 29,
+      "capacity_units": 1,
+      "customer_segment": "C",
+      "expected_net_value": 4.636593454486
+    },
+    {
+      "customer_id": "C0170",
+      "predicted_probability": 0.191082078483,
+      "contact_cost": 1,
+      "expected_deposit_value": 22,
+      "capacity_units": 1,
+      "customer_segment": "C",
+      "expected_net_value": 3.2038057266259994
+    },
+    {
+      "customer_id": "C0005",
+      "predicted_probability": 0.189776762007,
+      "contact_cost": 2,
+      "expected_deposit_value": 21,
+      "capacity_units": 3,
+      "customer_segment": "C",
+      "expected_net_value": 1.9853120021469999
+    },
+    {
+      "customer_id": "C0364",
+      "predicted_probability": 0.189704459144,
+      "contact_cost": 4,
+      "expected_deposit_value": 29,
+      "capacity_units": 3,
+      "customer_segment": "D",
+      "expected_net_value": 1.5014293151759999
+    },
+    {
+      "customer_id": "C0093",
+      "predicted_probability": 0.187008910548,
+      "contact_cost": 4,
+      "expected_deposit_value": 26,
+      "capacity_units": 3,
+      "customer_segment": "B",
+      "expected_net_value": 0.8622316742480001
+    },
+    {
+      "customer_id": "C0193",
+      "predicted_probability": 0.183257372669,
+      "contact_cost": 3,
+      "expected_deposit_value": 16,
+      "capacity_units": 1,
+      "customer_segment": "D",
+      "expected_net_value": -0.06788203729600006
+    },
+    {
+      "customer_id": "C0345",
+      "predicted_probability": 0.175152342607,
+      "contact_cost": 4,
+      "expected_deposit_value": 27,
+      "capacity_units": 2,
+      "customer_segment": "A",
+      "expected_net_value": 0.7291132503890001
+    }
+  ],
+  "qubo": {
+    "variable_order": [
+      "x_0",
+      "x_1",
+      "x_2",
+      "x_3",
+      "x_4",
+      "x_5",
+      "x_6",
+      "x_7",
+      "x_8",
+      "x_9",
+      "budget_slack_1",
+      "budget_slack_2",
+      "budget_slack_4",
+      "budget_slack_8",
+      "capacity_slack_1",
+      "capacity_slack_2",
+      "capacity_slack_4",
+      "capacity_slack_7"
+    ],
+    "penalties": {
+      "A_cardinality": 21.349110007032998,
+      "A_budget": 21.349110007032998,
+      "A_capacity": 21.349110007032998,
+      "objective_absolute_bound": 20.349110007032998
+    },
+    "penalty_justification": "Each constraint residual is integer, so any violation costs at least A. A = 1 + sum(abs(v_i)) exceeds the largest possible objective improvement.",
+    "energy_scale_used_for_variational_conditioning": 7173.300962363087,
+    "slack_bounds": {
+      "budget_minimum_any_six": 10,
+      "capacity_minimum_any_six": 8,
+      "budget_slack_maximum": 15,
+      "capacity_slack_maximum": 14,
+      "budget_slack_weights": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "capacity_slack_weights": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    "decision_qubits": 10,
+    "budget_slack_qubits": 4,
+    "capacity_slack_qubits": 4,
+    "total_qubits": 18
+  },
+  "quantum_optimizer": {
+    "algorithm": "SamplingVQE-style variational optimization",
+    "ansatz": "TwoLocal(rotation_blocks='ry', entanglement_blocks='cz', entanglement='linear', reps=2)",
+    "runs": [
+      {
+        "restart": 0,
+        "optimized_parameters": [
+          3.1415926857212546,
+          -2.8561270897736554e-07,
+          3.14159315444329,
+          3.1415928032859926,
+          3.1415927934465855,
+          3.141593046039687,
+          3.141592792793081,
+          -7.385161632234392e-08,
+          2.8120417295099613e-07,
+          4.569559576899536e-07,
+          9.315560944138732e-06,
+          3.1415930477342777,
+          3.141592168462282,
+          3.141592751407415,
+          1.5933247413153795e-05,
+          8.175066820014736e-07,
+          3.141593583224288,
+          3.141592989586767
+        ],
+        "optimizer_objective_scaled": -0.0024157948964018535,
+        "optimizer_evaluations": 2279,
+        "optimizer_success": true,
+        "converged_tolerance": true,
+        "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound."
+      }
+    ],
+    "sampled_bitstrings": 11,
+    "sampled_feasible_bitstrings": 8,
+    "best_objective": 17.329223857267998,
+    "best_bitstring_qiskit": "110011100001111101",
+    "best_bitstring_q0_first": "101111100001110011",
+    "decision_bits_q0_to_q9": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "budget_slack_bits": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "capacity_slack_bits": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "best_bitstring_count": 9965,
+    "circuit_telemetry": {
+      "logical_qubits": 18,
+      "physical_qubits": 20,
+      "original_depth": 23,
+      "transpiled_depth": 82,
+      "single_qubit_gate_count": 278,
+      "two_qubit_gate_count": 34,
+      "swap_count": 0,
+      "backend_name": "generic_backend_20q",
+      "basis_gates": [
+        "rz",
+        "sx",
+        "x",
+        "cx"
+      ],
+      "shots": 10000,
+      "seed": 42
+    }
+  },
+  "selected_ids": [
+    "C0168",
+    "C0091",
+    "C0322",
+    "C0170",
+    "C0005",
+    "C0364"
+  ],
+  "selected_probabilities": [
+    0.207877786553,
+    0.195725474965,
+    0.194365291534,
+    0.191082078483,
+    0.189776762007,
+    0.189704459144
+  ],
+  "budget_total": 11,
+  "capacity_total": 11,
+  "objective": 17.329223857267998,
+  "classical_benchmark": {
+    "combinations_evaluated": 210,
+    "feasible_count": 210,
+    "optimal_objective": 17.329223857267998,
+    "optimal_indices": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "optimal_ids": [
+      "C0168",
+      "C0091",
+      "C0322",
+      "C0170",
+      "C0005",
+      "C0364"
+    ]
+  },
+  "absolute_optimality_gap": 0.0,
+  "relative_optimality_gap": 0.0
+}

@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2"
+  },
+  "seed_controls": {
+    "python_random": 42,
+    "numpy": 42,
+    "scikit_learn": 42,
+    "qiskit_algorithm_globals_if_installed": 42,
+    "qiskit_transpiler": 42,
+    "aer_simulator": 42,
+    "pytorch_if_installed": 42,
+    "monte_carlo": 42
+  }
+}

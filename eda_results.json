@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "stage1_train": {
+    "rows": 300,
+    "columns": 17,
+    "target_counts": {
+      "no": 265,
+      "yes": 35
+    },
+    "positive_rate": 0.11666666666666667,
+    "categorical_features": [
+      "job",
+      "marital",
+      "education",
+      "default",
+      "housing",
+      "loan",
+      "contact",
+      "month",
+      "poutcome"
+    ],
+    "numerical_features": [
+      "age",
+      "balance",
+      "day",
+      "campaign",
+      "pdays",
+      "previous"
+    ],
+    "missing_values": 0,
+    "never_contacted_count": 254,
+    "never_contacted_rate": 0.8466666666666667
+  },
+  "stage2_data": {
+    "rows": 400,
+    "contact_cost_range": [
+      1,
+      4
+    ],
+    "capacity_units_range": [
+      1,
+      4
+    ],
+    "six_customer_cost_min_possible": 6,
+    "six_customer_cost_max_possible": 24,
+    "six_customer_capacity_min_possible": 6,
+    "six_customer_capacity_max_possible": 24,
+    "monte_carlo_six_subset_feasible_rate": 0.99852,
+    "monte_carlo_samples": 100000,
+    "budget_limit": 25,
+    "capacity_limit": 22
+  },
+  "leakage_guard": "Stage1_Test was not loaded by this module."
+}
